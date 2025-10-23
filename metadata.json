@@ -1,0 +1,5 @@
+{
+  "name": "Catholic Spiritual Guide",
+  "description": "An AI-powered spiritual guide based on Catholic traditions. Users can ask questions about scripture, faith, and life, receiving answers grounded in Catholic doctrine. The app also features an image generation tool to visually represent spiritual concepts.",
+  "requestFramePermissions": []
+}
